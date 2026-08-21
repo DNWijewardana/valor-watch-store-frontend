@@ -141,13 +141,13 @@ nav .cart{
 .mainwatch{
     width: 500px;
     position: absolute;
-    right: 20px;
+    right: 80px;
     bottom: 20px;
     transition: 1s;
 }
 
 .mainwatch:hover{
-    transform: translateX(20px)
+    transform: translateX(-20px)
 }
 
 /*--------Details Bar-------*/
@@ -159,7 +159,7 @@ nav .cart{
     align-items: center;
     justify-content: space-between;
     margin: auto;
-    padding: 0 100px;
+    padding: 0 8%;
 }
 
 .details-col{
@@ -185,12 +185,12 @@ nav .cart{
 /*--------Shop Now----------*/
 
 .shopnow{
-    width: 88%;
-    margin: auto;
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 60px;
+    gap: 30px;
+    padding: 60px 8% 0;
 }
 
 .shopnow-col{
@@ -199,7 +199,6 @@ nav .cart{
     justify-content: space-between;
     width: 100%;
     color: black;
-    margin: 10px;
     border-radius: 10px;
     background: #f0f0f0;
     border: 1px solid #f0f0f0;
@@ -367,8 +366,8 @@ nav .cart{
     justify-content: space-between;
     align-items: center;
     background-color: #f0f0f0;
-    padding: 100px;
-    margin: 20px 0;
+    padding: 60px 8%;
+    margin: 40px 0;
 }
 
 .offer-col{
@@ -406,7 +405,7 @@ nav .cart{
 
 .section-p1
 {
-    padding: 40px 80px;
+    padding: 60px 8%;
 }
 #feature
 {
@@ -478,16 +477,15 @@ footer
     bottom: 0;
     background: #262626;
     color: #fff;
-    padding: 50px 0 30px;
+    padding: 60px 8% 30px;
     border-top-left-radius: 125px;
-    font-size: 13px;
-    line-height: 20px;
+    font-size: 14px;
+    line-height: 24px;
 }
 
 .footerrow
 {
-    width: 85%;
-    margin: auto;
+    width: 100%;
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
@@ -609,3 +607,48 @@ hr
     width: 40px;
     margin-right: 10px;
 }
+/*--------Media Queries for Responsiveness--------*/
+@media (max-width: 991px) {
+    .left h1 { font-size: 80px; line-height: 90px; }
+    .mainwatch { width: 350px; }
+    .details { flex-wrap: wrap; padding: 20px 8%; justify-content: center; }
+    .details-col { flex-basis: 45%; justify-content: center; margin: 10px; }
+    .shopnow { flex-direction: column; gap: 20px; padding: 40px 8%; }
+    .shopnow-col { margin-bottom: 20px; }
+    .offer { flex-direction: column; height: auto; text-align: center; padding: 40px 8%; margin: 20px 0; }
+    .offer img { width: 250px; margin-bottom: 20px; }
+    #product1 .pro { width: 45%; }
+    .footerrow-col { flex-basis: 50%; }
+}
+
+@media (max-width: 767px) {
+    nav ul { text-align: center; padding-right: 0; }
+    nav ul li { margin: 10px 15px; }
+    .left { margin-top: 80px; text-align: center; width: 100%; right: 0; padding: 0 8%; }
+    .left h1 { font-size: 60px; line-height: 70px; }
+    .row { justify-content: center; }
+    .mainwatch { display: none; }
+    
+    .details-col { flex-basis: 100%; text-align: center; flex-direction: column; }
+    .details-col img { padding-right: 0; margin-bottom: 10px; }
+    
+    .shopnow-col { flex-direction: column; text-align: center; }
+    .shopnow-col img { width: 100%; padding-right: 0; margin-top: 20px; }
+    .shopnow-text { padding: 20px; }
+    
+    #product1 .pro { width: 100%; }
+    
+    .offer-col h3 { font-size: 35px; }
+    
+    #feature { justify-content: center; }
+    #feature .fe-box { margin: 10px; }
+    
+    .footerrow-col { flex-basis: 100%; text-align: center; margin-bottom: 30px; }
+    .footerrow-col h3 { margin: 0 auto 20px; }
+    .underline { display: none; }
+    .email-id { margin: 20px auto; }
+    .social-icn { position: static; justify-content: center; margin-top: 20px; }
+    .social-icn img { margin: 0 10px; }
+    footer { border-top-left-radius: 50px; padding: 40px 8% 20px; }
+}
+

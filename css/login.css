@@ -1,19 +1,22 @@
 *{
     margin: 0;
-    padding: 0%;
+    padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
 
 body{
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     background-image: url(../images/branding/Banner.jpg);
     background-position: center;
     background-size: cover;
     position: relative;
     padding: 0 8%;
+    display: flex;
+    flex-direction: column;
 }
+
 nav img{
     width: 85px;
     cursor: pointer;
@@ -62,88 +65,121 @@ nav ul li a{
     position: relative;
 }
 
-nav .cart{
-    width: 30px;
-    cursor: pointer;
+.loginbox{
+    width: 380px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    color: white;
+    margin: auto;
+    position: relative;
+    padding: 60px 40px 40px;
+    border-radius: 20px;
+    top: 50px;
+    margin-bottom: 100px;
 }
 
-.loginbox{
-    width: 320px;
-    height: 450px;
-    background: rgba(0, 0, 0, 0.8);
-    color: white;
-    top: 50%;
-    left: 50%;
-    position: absolute;
-    transform: translate(-50%,-50%);
-    box-sizing: border-box;
-    padding: 70px 30px;
-    border-radius: 20px;
-}
 .user{
-    width: 100px;
-    height: 100px;
-    border-radius: 110%;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
     position: absolute;
-    top: -50px;
-    left: 34%;
+    top: -45px;
+    left: calc(50% - 45px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    border: 3px solid rgba(255,255,255,0.2);
 }
 
 h1{
     margin: 0;
-    padding: 0 0 20px;
+    padding: 0 0 30px;
     text-align: center;
-    font-size: 30px;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 1px;
 }
 
 .loginbox p{
     margin: 0;
     padding: 0;
-    font-weight: bold;
+    font-weight: 500;
+    font-size: 14px;
+    color: #e0e0e0;
 }
 
 .loginbox input{
     width: 100%;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
-.loginbox input[type = "text"],input[type = "password"]{
+.loginbox input[type = "text"], .loginbox input[type = "password"]{
     border: none;
-    border-bottom: 1px solid #fff;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
     background: transparent;
     outline: none;
     height: 40px;
     color: #fff;
-    font-size: 16px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
 
+.loginbox input[type = "text"]:focus, .loginbox input[type = "password"]:focus{
+    border-bottom: 2px solid #fff;
 }
 
 .loginbox input[type = "submit"]{
     border: none;
-    border-radius: 20px;
-    background: white;
+    border-radius: 25px;
+    background: #fff;
     outline: none;
-    height: 40px;
-    color: black;
+    height: 45px;
+    color: #111;
     font-size: 16px;
-
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
 }
 
 .loginbox input[type = "submit"]:hover{
-    cursor: pointer;
-    background: #fff;
-    color: #3b7f94;
+    background: #e4e4e4;
+    transform: translateY(-2px);
+    color: #000;
 }
 
 .loginbox a{
     text-decoration: none;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 20px;
-    color: white;
-
+    color: #b3b3b3;
+    transition: 0.3s;
 }
 
 .loginbox a:hover{
-    color: #777;
+    color: #fff;
 }
 
+.loginbox .hav{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.loginbox .hav a{
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    nav ul { text-align: center; padding-right: 0; }
+    nav ul li { margin: 10px 15px; }
+    .loginbox{
+        width: 100%;
+        max-width: 380px;
+        padding: 50px 30px 30px;
+    }
+}
