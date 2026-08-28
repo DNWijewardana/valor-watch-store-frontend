@@ -657,9 +657,9 @@ hr
 .shop-banner { height: 40vh; }
 .shop-banner .left { display: none; }
 .shop-banner .mainwatch { display: none; }
-.page-header-text { margin-top: 60px; text-align: center; color: white; }
-.page-header-text h2 { font-size: 40px; }
-.page-header-text p { font-size: 16px; margin-top: 10px; }
+.page-header-text { margin-top: 60px; text-align: center; color: #222; }
+.page-header-text h2 { font-size: 40px; color: #222; }
+.page-header-text p { font-size: 16px; margin-top: 10px; font-weight: 500; }
 
 
 /*-------Pagination-------*/
@@ -682,14 +682,17 @@ hr
 .details-text li { list-style: none; display: flex; align-items: center; padding: 10px 0; }
 .details-text li i { font-size: 14px; padding-right: 15px; }
 .details-text li p { font-size: 14px; }
-.map { width: 55%; height: 400px; }
-.map iframe { width: 100%; height: 100%; border: 0; }
-#form-details { padding: 40px 8%; margin: 30px 0; border: 1px solid #e1e1e1; display: flex; justify-content: space-between; }
-#form-details form { width: 65%; display: flex; flex-direction: column; align-items: flex-start; }
-#form-details form span { font-size: 12px; }
-#form-details form h2 { font-size: 26px; line-height: 35px; padding: 20px 0; }
-#form-details form input, #form-details form textarea { width: 100%; padding: 12px 15px; outline: none; margin-bottom: 20px; border: 1px solid #e1e1e1; background: transparent; color: #000; }
-#form-details form button { background: #000; color: #fff; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+.contact-form-container { width: 50%; padding: 40px; background-color: #f9f9f9; border-radius: 10px; box-shadow: 0px 5px 15px rgba(0,0,0,0.05); }
+.contact-form-container form { width: 100%; display: flex; flex-direction: column; align-items: flex-start; }
+.contact-form-container form span { font-size: 12px; font-weight: 600; color: #777; }
+.contact-form-container form h2 { font-size: 26px; line-height: 35px; padding: 10px 0 20px 0; }
+.contact-form-container form input, .contact-form-container form textarea { width: 100%; padding: 12px 15px; outline: none; margin-bottom: 20px; border: 1px solid #e1e1e1; background: #fff; color: #000; border-radius: 5px; }
+.contact-form-container form button { background: #000; color: #fff; padding: 12px 30px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: 500; transition: 0.3s; }
+.contact-form-container form button:hover { background: #444; }
+@media (max-width: 799px) {
+    #contact-details { flex-direction: column; }
+    .details-text, .contact-form-container { width: 100%; margin-bottom: 30px; }
+}
 
 
 /*--------Product Page--------*/
